@@ -1,15 +1,15 @@
-#17 de Marzo de 2017
+# 17 de Marzo de 2017
 
 A la hora de probar la práctica a realizar vamos a necesitar establecer la conexión para Apache Kafka, porque sino no va a funcionar. Lo primero sería descargar Apache Kafka, pero ya lo descargué el otro día y lo incluí en el proyecto para que todos tengamos la misma versión. Como Kafka trabaja con Zookeeper, la conexión se va a establecer en dos partes:
 
-##MAC
+## MAC
 
 1. Abrir una ventana de GIT BASH en la carpeta de Kafka.
 2. Comando para establecer la conexión con Zookeeper: bin/zookeeper-server-start.sh config/zookeeper.properties
 3. Dejar ese proceso corriendo y abrir otra ventana de GIT BASH en la carpeta Kafka.
 4. Comando para establecer la conexión con Kafka: bin/kafka-server-start.sh config/server.properties
 
-##Windows
+## Windows
 
 1. Abrir una ventana de GIT BASH en la carpeta de Kafka.
 2. Comando para establecer la conexión con Zookeeper: bin/windows/zookeeper-server-start.bat config/zookeeper.properties
